@@ -58,9 +58,11 @@ async function fromOrigin(file, env, ctx) {
     const ext = file.split('.').pop().toLowerCase();
     const headers = new Headers({ 'Content-Type': TYPES[ext] || 'application/octet-stream', 'Cache-Control': cacheControl(file), ...SECURITY });
     res = new Response(up.body, { status: 200, headers });
-    ctx && ctx.waitUntil(cache.put(key, new Response(res.clone().body, { headers: { ...Object.fromEntries(headers), 'Cache-Control': 'public, max-age=300' } })));
+    const stored = new Headers(headers); stored.set('Cache-Control', 'public, max-age=300');
+    ctx && ctx.waitUntil(cache.put(key, new Response(res.clone().body, { headers: stored })));
   }
-  return new Response(res.body, { status: 200, headers: new Headers({ ...Object.fromEntries(res.headers), 'Cache-Control': cacheControl(file) }) });
+  const out = new Headers(res.headers); out.set('Cache-Control', cacheControl(file));
+  return new Response(res.body, { status: 200, headers: out });
 }
 
 /* The same interface as the static-assets binding, so worker.js reads the catalogue unchanged. */
