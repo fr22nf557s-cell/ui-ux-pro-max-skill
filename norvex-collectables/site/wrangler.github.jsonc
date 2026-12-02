@@ -1,0 +1,14 @@
+// Cloudflare Worker config for the "served from GitHub" deployment: no build or upload step.
+// The Worker reads the site's public files from this folder on GitHub (see checkout/github-entry.js),
+// caches them at the edge, and runs the Stripe checkout at /session.
+// Deploy: npx wrangler deploy -c wrangler.github.jsonc
+// Secrets (Worker → Settings → Variables and Secrets): STRIPE_SECRET_KEY.
+{
+  "name": "norvexcollectables",
+  "main": "checkout/github-entry.js",
+  "compatibility_date": "2026-09-01",
+  "vars": { "SITE_URL": "https://norvexcollectables.com" },
+  "keep_vars": true,
+  "workers_dev": true,
+  "observability": { "enabled": true }
+}
