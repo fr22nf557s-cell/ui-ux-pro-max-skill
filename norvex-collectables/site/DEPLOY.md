@@ -51,10 +51,13 @@ paityn.ns.cloudflare.com
 Once they switch (usually 5–30 minutes, occasionally a few hours) the zone goes active and
 norvexcollectables.co.uk serves the site over HTTPS automatically.
 
-## Email (so info@norvexcollectables.co.uk works)
+## Email (info@norvexcollectables.co.uk)
 
-Cloudflare → norvexcollectables.co.uk → **Email → Email Routing → Enable**, then forward
-`info@norvexcollectables.co.uk` to the inbox you read. Free.
+The mailbox is on **Google Workspace**. Its DNS records were copied from GoDaddy into Cloudflare
+before the nameserver switch, so mail keeps flowing: MX `smtp.google.com` (priority 1), SPF
+`v=spf1 include:_spf.google.com ~all` (GoDaddy's managed include, flattened to what it resolved
+to), DMARC (unchanged), Google DKIM at `google._domainkey`, and the Google site-verification TXT.
+Don't enable Cloudflare Email Routing — it would replace the Google MX record.
 
 ## Taking orders
 
