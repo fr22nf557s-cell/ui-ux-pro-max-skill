@@ -764,6 +764,7 @@ select.input { appearance: none; -webkit-appearance: none; padding-right: 2.5rem
 .active-filters { display: flex; flex-wrap: wrap; gap: 0.4rem; margin-bottom: var(--space-4); }
 .active-filters:empty { display: none; }
 .empty { text-align: center; padding: 4rem 1rem; display: grid; gap: 1rem; justify-items: center; color: var(--nv-text-2); border: 1px dashed var(--nv-border-2); border-radius: var(--r-lg); }
+.empty > svg { width: 2.5rem; height: 2.5rem; color: var(--nv-gold); }
 
 /* --------------------------------------------------------------------------
    15. Product detail page
