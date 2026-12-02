@@ -64,7 +64,7 @@ window.NORVEX_DATA = {
     "returnsDays": 14,
     "checkout": {
       "provider": "stripe",
-      "endpoint": ""
+      "endpoint": "/session"
     },
     "orders": {
       "paused": true,
@@ -72,7 +72,7 @@ window.NORVEX_DATA = {
       "message": "We've paused new orders for a short while. Everything here stays browsable and will be back to buy soon."
     },
     "whatsapp": {
-      "number": "",
+      "number": "447492474669",
       "hours": "Monday to Friday, 9am to 6pm (UK)",
       "replyTime": "within a couple of hours in opening hours"
     }
