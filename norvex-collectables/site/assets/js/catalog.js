@@ -37,7 +37,7 @@ window.NORVEX_DATA = {
     "currency": "GBP",
     "locale": "en-GB",
     "freeShippingThreshold": 100,
-    "supportEmail": "info@norvexcollectables.com",
+    "supportEmail": "info@norvexcollectables.co.uk",
     "business": {
       "legalName": "Norvex Gaming Limited",
       "tradingName": "Norvex Collectables",

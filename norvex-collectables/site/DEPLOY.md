@@ -1,11 +1,11 @@
-# How norvexcollectables.com is deployed
+# How norvexcollectables.co.uk is deployed
 
 The site runs as its own Cloudflare Worker, **`norvexcollectables`**, on the same Cloudflare account
 as the Norvex Gaming checkout. It is completely separate from Norvex Gaming: norvexgaming.com keeps
 publishing through GitHub Pages exactly as before.
 
 - Live now: https://norvexcollectables.gohilan2003.workers.dev
-- Custom domains attached to the Worker: `norvexcollectables.com`, `www.norvexcollectables.com`
+- Custom domains attached to the Worker: `norvexcollectables.co.uk`, `www.norvexcollectables.co.uk`
   (`www` redirects to the bare domain)
 
 ## How it works
@@ -44,17 +44,17 @@ The domain was added to Cloudflare and is **pending** until its nameservers poin
 Where the domain was bought, replace its nameservers with:
 
 ```
-carlos.ns.cloudflare.com
-rosalie.ns.cloudflare.com
+justin.ns.cloudflare.com
+paityn.ns.cloudflare.com
 ```
 
 Once they switch (usually 5–30 minutes, occasionally a few hours) the zone goes active and
-norvexcollectables.com serves the site over HTTPS automatically.
+norvexcollectables.co.uk serves the site over HTTPS automatically.
 
-## Email (so info@norvexcollectables.com works)
+## Email (so info@norvexcollectables.co.uk works)
 
-Cloudflare → norvexcollectables.com → **Email → Email Routing → Enable**, then forward
-`info@norvexcollectables.com` to the inbox you read. Free.
+Cloudflare → norvexcollectables.co.uk → **Email → Email Routing → Enable**, then forward
+`info@norvexcollectables.co.uk` to the inbox you read. Free.
 
 ## Taking orders
 

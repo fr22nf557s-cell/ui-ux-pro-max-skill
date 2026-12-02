@@ -17,7 +17,7 @@ build command `cd norvex-collectables/site && bash build.sh`, deploy command
 ## Or: as part of the site on Cloudflare Pages
 
 If the site is hosted on Cloudflare Pages, `functions/session.js` deploys with it and answers at
-`https://norvexcollectables.com/session`; no separate Worker. Add `STRIPE_SECRET_KEY` (secret) and
+`https://norvexcollectables.co.uk/session`; no separate Worker. Add `STRIPE_SECRET_KEY` (secret) and
 `SITE_URL` under the Pages project's *Settings → Variables and Secrets*, set
 `"endpoint": "/session"` in `catalog.js`, push.
 
@@ -31,7 +31,7 @@ If the site is hosted on Cloudflare Pages, `functions/session.js` deploys with i
      with only *Checkout Sessions: Write* and *Checkout Sessions: Read* (`rk_live_…` to take real
      payments, `rk_test_…` to try it first). Open the Worker URL with `/session` on the end to see
      which mode it is in: `{"ok":true,…,"mode":"live"}`.
-   - `SITE_URL` — `https://norvexcollectables.com`
+   - `SITE_URL` — `https://norvexcollectables.co.uk`
    Optional: `SHIP_COUNTRIES` (`GB,IE,FR,DE`), `SHIPPING_STANDARD` (pence, default 499, free above
    the catalogue's free-shipping threshold), `SHIPPING_EXPRESS` (pence, default 999; `0` hides it).
 4. Copy the worker's URL from its overview page, e.g. `https://norvex-checkout.<you>.workers.dev`.

@@ -5,7 +5,7 @@
 set -euo pipefail
 cd "$(dirname "$0")"
 PAGES="index.html shop.html product.html order.html help.html about.html legal.html 404.html manage.html"
-SITE_URL="https://norvexcollectables.com"
+SITE_URL="https://norvexcollectables.co.uk"
 # refuse to build from a broken catalogue (a typo in the GitHub editor must not blank the live shop)
 node scripts/check-catalog.mjs
 rm -rf _site

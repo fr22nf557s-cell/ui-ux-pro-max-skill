@@ -19,9 +19,9 @@
 
    Settings (Worker → Settings → Variables):
      STRIPE_SECRET_KEY   secret  sk_live_… (or sk_test_… while testing)
-     SITE_URL            https://norvexcollectables.com          (default)
+     SITE_URL            https://norvexcollectables.co.uk          (default)
      CATALOG_URL         ${SITE_URL}/assets/js/catalog.js   (default)
-     ALLOWED_ORIGINS     https://norvexcollectables.com,https://www.norvexcollectables.com
+     ALLOWED_ORIGINS     https://norvexcollectables.co.uk,https://www.norvexcollectables.co.uk
      SHIP_COUNTRIES      GB                                 (comma-separated ISO codes)
      SHIPPING_STANDARD   499   pence, free above the catalogue's freeShippingThreshold
      SHIPPING_EXPRESS    999   pence, set to 0 to hide the express option
@@ -131,7 +131,7 @@ export function orderSummary(s) {
 
 export default {
   async fetch(request, env) {
-    const site = String(env.SITE_URL || 'https://norvexcollectables.com').replace(/\/$/, '');
+    const site = String(env.SITE_URL || 'https://norvexcollectables.co.uk').replace(/\/$/, '');
     const allowed = String(env.ALLOWED_ORIGINS || `${site},${site.replace('https://', 'https://www.')}`).split(',').map((s) => s.trim()).filter(Boolean);
     const origin = request.headers.get('Origin') || '';
     const cors = { 'Access-Control-Allow-Origin': allowed.includes(origin) ? origin : allowed[0], 'Access-Control-Allow-Methods': 'POST, OPTIONS', 'Access-Control-Allow-Headers': 'Content-Type', Vary: 'Origin' };

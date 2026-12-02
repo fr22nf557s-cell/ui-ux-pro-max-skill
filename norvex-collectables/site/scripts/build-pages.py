@@ -56,12 +56,12 @@ def head(title, desc, extra='', canonical=None, pre=''):
   <title>{title}</title>
   <meta name="description" content="{desc}">
   <meta name="theme-color" content="#0a0a0a">
-  <link rel="canonical" href="https://norvexcollectables.com/{canonical}">
-  <meta property="og:url" content="https://norvexcollectables.com/{canonical}">
+  <link rel="canonical" href="https://norvexcollectables.co.uk/{canonical}">
+  <meta property="og:url" content="https://norvexcollectables.co.uk/{canonical}">
   <meta property="og:type" content="website">
   <meta property="og:title" content="{title}">
   <meta property="og:description" content="{desc}">
-  <meta property="og:image" content="https://norvexcollectables.com/assets/img/og-image.jpg">
+  <meta property="og:image" content="https://norvexcollectables.co.uk/assets/img/og-image.jpg">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
   <meta name="twitter:card" content="summary_large_image">
@@ -221,7 +221,7 @@ VAULT = f'''    <!-- ========================================================= V
       </div>
     </section>''' if HAS_SINGLES else ''
 
-ORG_JSONLD = '  <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://norvexcollectables.com/#org", "name": "Norvex Collectables", "legalName": "Norvex Gaming Limited", "url": "https://norvexcollectables.com/", "logo": "https://norvexcollectables.com/assets/img/logo-512.png", "email": "info@norvexcollectables.com", "address": {"@type": "PostalAddress", "streetAddress": "302 Harrow Road", "addressLocality": "Wembley", "postalCode": "HA9 6LL", "addressCountry": "GB"}}, {"@type": "WebSite", "@id": "https://norvexcollectables.com/#site", "url": "https://norvexcollectables.com/", "name": "Norvex Collectables", "publisher": {"@id": "https://norvexcollectables.com/#org"}, "potentialAction": {"@type": "SearchAction", "target": {"@type": "EntryPoint", "urlTemplate": "https://norvexcollectables.com/shop.html?q={search_term_string}"}, "query-input": "required name=search_term_string"}}]}</script>\n'
+ORG_JSONLD = '  <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://norvexcollectables.co.uk/#org", "name": "Norvex Collectables", "legalName": "Norvex Gaming Limited", "url": "https://norvexcollectables.co.uk/", "logo": "https://norvexcollectables.co.uk/assets/img/logo-512.png", "email": "info@norvexcollectables.co.uk", "address": {"@type": "PostalAddress", "streetAddress": "302 Harrow Road", "addressLocality": "Wembley", "postalCode": "HA9 6LL", "addressCountry": "GB"}}, {"@type": "WebSite", "@id": "https://norvexcollectables.co.uk/#site", "url": "https://norvexcollectables.co.uk/", "name": "Norvex Collectables", "publisher": {"@id": "https://norvexcollectables.co.uk/#org"}, "potentialAction": {"@type": "SearchAction", "target": {"@type": "EntryPoint", "urlTemplate": "https://norvexcollectables.co.uk/shop.html?q={search_term_string}"}, "query-input": "required name=search_term_string"}}]}</script>\n'
 
 CANONICAL = ''
 INDEX = head('Norvex Collectables — Sealed TCG product, ' + ('graded singles &amp; pre-orders' if HAS_SINGLES else 'pre-orders &amp; accessories'),
@@ -377,7 +377,7 @@ INDEX = head('Norvex Collectables — Sealed TCG product, ' + ('graded singles &
             <button class="btn btn--primary" type="submit">Join the list</button>
             <span class="field__error" id="nl-error" style="grid-column:1/-1">Enter a valid email address.</span>
           </form>
-          <p class="newsletter__success" role="status">{ic('check')} Your email app should open with the request ready to send. If it doesn't, email <a href="mailto:info@norvexcollectables.com?subject=Allocation%20list">info@norvexcollectables.com</a> with the subject “Allocation list”.</p>
+          <p class="newsletter__success" role="status">{ic('check')} Your email app should open with the request ready to send. If it doesn't, email <a href="mailto:info@norvexcollectables.co.uk?subject=Allocation%20list">info@norvexcollectables.co.uk</a> with the subject “Allocation list”.</p>
           <p class="newsletter__fine">One email a week at most. Unsubscribe by replying “stop”.</p>
         </div>
       </div>
@@ -483,7 +483,7 @@ ORDER = head('Order confirmed · Norvex Collectables', 'Your Norvex Collectables
   </main>
 {FOOTER}'''
 
-EMAIL = '<a data-email href="mailto:info@norvexcollectables.com">info@norvexcollectables.com</a>'
+EMAIL = '<a data-email href="mailto:info@norvexcollectables.co.uk">info@norvexcollectables.co.uk</a>'
 def textpage(page, canonical, title, desc, crumb, eyebrow, h1, lede, toc, body, extra=''):
     global CANONICAL
     CANONICAL = canonical
@@ -594,7 +594,7 @@ LEGAL = textpage('legal', 'legal.html', 'Terms of sale, privacy &amp; cookies ·
     'Legal', 'Legal', 'Terms of sale, privacy <em>and cookies.</em>',
     'The plain-English version of how buying from Norvex Collectables works. Nothing here affects your statutory rights as a consumer.',
     [('terms', 'Terms of sale'), ('privacy', 'Privacy'), ('cookies', 'Cookies &amp; storage')],
-    sec('terms', 'Terms of sale', f'''            <p>These terms apply to every order placed on norvexcollectables.com. By placing an order you agree to them. "We" and "us" means:</p>
+    sec('terms', 'Terms of sale', f'''            <p>These terms apply to every order placed on norvexcollectables.co.uk. By placing an order you agree to them. "We" and "us" means:</p>
             <address class="business" data-business></address>
             <h3 class="h4">1. Ordering and contract</h3>
             <p>Your order is an offer to buy. We accept it, and a contract is formed, when we dispatch the goods. The confirmation page and receipt acknowledge your order; they are not acceptance. We may decline an order, for example if stock is unavailable, a price was clearly listed in error or we cannot verify payment, in which case you are refunded in full.</p>

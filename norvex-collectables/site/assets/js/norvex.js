@@ -483,7 +483,7 @@
   }
 
   function mailto(subject, body) {
-    return `mailto:${config.supportEmail || 'info@norvexcollectables.com'}?subject=${encodeURIComponent(subject)}${body ? '&body=' + encodeURIComponent(body) : ''}`;
+    return `mailto:${config.supportEmail || 'info@norvexcollectables.co.uk'}?subject=${encodeURIComponent(subject)}${body ? '&body=' + encodeURIComponent(body) : ''}`;
   }
 
   /* business details, contact email and social links all come from the catalogue config,
