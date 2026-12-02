@@ -41,7 +41,9 @@ function resolve(pathname) {
 function cacheControl(file) {
   if (file.startsWith('assets/img/products/') || file.startsWith('assets/fonts/')) return 'public, max-age=31536000, immutable';
   if (file.startsWith('assets/')) return 'public, max-age=300';
-  return 'public, max-age=300';
+  // no-transform: Cloudflare must not rewrite pages (e.g. inject its analytics beacon) — the
+  // privacy policy promises no analytics or tracking.
+  return 'public, max-age=300, no-transform';
 }
 
 async function fromOrigin(file, env, ctx) {
